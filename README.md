@@ -46,6 +46,7 @@ This list can help any dev save hours or even days of development time and can a
 - [LaraHack](https://github.com/ScientificClubofESI/LaraHack) - LaraHack is a complete administration systems designed especially for hackathons and similar competitions
 - [Hackathon Manager](https://github.com/codeRIT/hackathon-manager) - All-in-one platform for hackathon registration & logistics
 - [Gavel](https://github.com/anishathalye/gavel) - Gavel is a project expo judging system
+- [Creditable Hackathon Scorecard](https://github.com/FlicLabs/creditable-mcp/tree/main/hackathons) - An offline scorecard for assigning judges, excluding conflicts and combining three reviews per project
 - [Expo](https://github.com/nealrs/expo) - An expo / table numbers app for your Devpost hackathon
 - [HELPq](https://github.com/ehzhang/HELPq) - An extensible real-time queue application, for mentorship @hackathons and classrooms
 - [Nucleus](https://github.com/hacktx/nucleus) -  A comprehensive hackathon application system that from HackTX. Built using PHP
